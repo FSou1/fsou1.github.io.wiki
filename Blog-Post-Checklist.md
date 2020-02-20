@@ -2,9 +2,9 @@
 - [ ] Layout
   - [ ] Thumbnail
   - [ ] TL;DR
-  - [ ] Demo
-  - [ ] GitHub source code
-  - [ ] Follow me
+  - [ ] [Stackblitz](https://stackblitz.com/@FSou1) demo
+  - [ ] [GitHub](https://github.com/FSou1) source code
+  - [ ] Support
 - [ ] Improve readability with:
   - [ ] [Grammarly](https://app.grammarly.com/)
   - [ ] [Linguix](https://linguix.com/)
