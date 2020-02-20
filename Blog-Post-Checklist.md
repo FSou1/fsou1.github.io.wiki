@@ -2,6 +2,7 @@
 - [ ] Layout
   - [ ] Thumbnail
   - [ ] TL;DR
+  - [ ] Table of contents
   - [ ] [Stackblitz](https://stackblitz.com/@FSou1) demo
   - [ ] [GitHub](https://github.com/FSou1) source code
   - [ ] Support
