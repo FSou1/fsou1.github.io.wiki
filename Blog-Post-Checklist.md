@@ -1,11 +1,16 @@
 - [ ] Post length 5-10k
 - [ ] Layout
   - [ ] Thumbnail
+  - [ ] Introduction
   - [ ] TL;DR
   - [ ] Table of contents
   - [ ] [Stackblitz](https://stackblitz.com/@FSou1) demo
   - [ ] [GitHub](https://github.com/FSou1) source code
+  - [ ] Summary
   - [ ] Support
+  - [ ] Tags
+  - [ ] Discuss this post on
+  - [ ] Further reading
 - [ ] Improve readability with:
   - [ ] [Grammarly](https://app.grammarly.com/)
   - [ ] [Linguix](https://linguix.com/)
