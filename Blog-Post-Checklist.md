@@ -10,6 +10,8 @@
   - [ ] Support
   - [ ] Tags
   - [ ] Discuss this post on
+    - [ ] HackerNews
+    - [ ] Reddit
   - [ ] Further reading
 - [ ] Improve readability with:
   - [ ] [Grammarly](https://app.grammarly.com/)
@@ -22,3 +24,8 @@
   - [ ] [LinkedIn](https://www.linkedin.com/in/maxim-zhukov-0648a8b5/)
   - [ ] [HackerNews](https://news.ycombinator.com/)
   - [ ] [Reddit](https://www.reddit.com/)
+    - [ ] [/r/programming](https://www.reddit.com/r/programming/)
+    - [ ] [/r/angular](https://www.reddit.com/r/angular/)
+    - [ ] [/r/webdev](https://www.reddit.com/r/webdev/)
+    - [ ] [/r/javascript](https://www.reddit.com/r/javascript/)
+    - [ ] [/r/frontend](https://www.reddit.com/r/Frontend/)
