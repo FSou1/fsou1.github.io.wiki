@@ -1,0 +1,18 @@
+- [ ] Post length 5-10k
+- [ ] Layout
+  - [ ] Thumbnail
+  - [ ] TL;DR
+  - [ ] Demo
+  - [ ] GitHub source code
+  - [ ] Follow me
+- [ ] Improve readability with:
+  - [ ] [Grammarly](https://app.grammarly.com/)
+  - [ ] [Linguix](https://linguix.com/)
+  - [ ] [ProWritingAid](https://prowritingaid.com/)
+  - [ ] [Hemingway App](http://www.hemingwayapp.com/)
+- [ ] Publish at:
+  - [ ] [Medium](https://medium.com/@maximzhukov_dev)
+  - [ ] [Twitter](https://twitter.com/maximzhukov_dev)
+  - [ ] [LinkedIn](https://www.linkedin.com/in/maxim-zhukov-0648a8b5/)
+  - [ ] [HackerNews](https://news.ycombinator.com/)
+  - [ ] [Reddit](https://www.reddit.com/)
