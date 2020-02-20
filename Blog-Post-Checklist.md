@@ -15,7 +15,6 @@
   - [ ] Further reading
 - [ ] Improve readability with:
   - [ ] [Grammarly](https://app.grammarly.com/)
-  - [ ] [Linguix](https://linguix.com/)
   - [ ] [ProWritingAid](https://prowritingaid.com/)
   - [ ] [Hemingway App](http://www.hemingwayapp.com/)
 - [ ] Publish at:
